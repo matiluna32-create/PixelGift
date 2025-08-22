@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PixelGift | Gift Cards, Suscripciones y Videojuegos Digitales</title>
+<meta name="description" content="Tu tienda gamer de confianza. Gift cards PSN, Xbox, Nintendo, Steam, Google Play y Apple. Suscripciones PS Plus, Game Pass, EA Play y más. Entrega inmediata por email/WhatsApp.">
+<style>
+  /* RESET */
+  * {margin:0; padding:0; box-sizing:border-box; font-family: 'Inter', sans-serif;}
+  body {background:#0D0D10; color:#F8F8FA; line-height:1.5;}
+  a {color:#15A1FF; text-decoration:none;}
+  h1,h2,h3,h4,h5 {font-family:'Oswald', sans-serif;}
+  .container {width:90%; max-width:1200px; margin:auto; padding:20px;}
+  header {text-align:center; padding:50px 0; background:#111;}
+  header img {max-width:200px; margin-bottom:20px;}
+  header h1 {font-size:3rem; color:#fff; margin-bottom:10px;}
+  header p {font-size:1.2rem; color:#B8B8C6;}
+  .buttons {margin:20px 0;}
+  .buttons a {display:inline-block; margin:5px; padding:12px 25px; border-radius:8px; font-weight:bold; color:#fff;}
+  .btn-gift {background:#15A1FF;}
+  .btn-game {background:#9417FF;}
+  .btn-sub {background:#00FFC6;}
+  section {padding:50px 0; border-bottom:1px solid #222;}
+  section h2 {font-size:2.5rem; color:#fff; margin-bottom:20px; text-align:center;}
+  .cards {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+  .card {background:#1A1A22; padding:20px; border-radius:12px; text-align:center;}
+  .card h3 {margin-bottom:10px; color:#fff;}
+  .card p {margin-bottom:5px; color:#B8B8C6;}
+  .card a {margin-top:10px; display:inline-block; background:#15A1FF; padding:10px 20px; border-radius:6px; color:#fff;}
+  footer {text-align:center; padding:30px 20px; color:#B8B8C6; font-size:0.9rem;}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="pixelgift_logo_dark.png" alt="PixelGift Logo">
+  <h1>PixelGift</h1>
+  <p>Tu mundo gamer, al instante. Entrega inmediata • Códigos 100% originales • Atención por WhatsApp</p>
+  <div class="buttons">
+    <a href="#giftcards" class="btn-gift">Comprar Gift Cards</a>
+    <a href="#videojuegos" class="btn-game">Comprar Videojuegos</a>
+    <a href="#suscripciones" class="btn-sub">Comprar Suscripciones</a>
+  </div>
+</header>
+
+<section id="giftcards" class="container">
+  <h2>Gift Cards</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>PSN 10 USD</h3>
+      <p>SKU: PG-PSN-10</p>
+      <p>Entrega inmediata - Región: USA</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero PSN 10 USD (SKU PG-PSN-10)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+    <div class="card">
+      <h3>Xbox 25 USD</h3>
+      <p>SKU: PG-XBL-25</p>
+      <p>Entrega inmediata - Región: Global</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero Xbox 25 USD (SKU PG-XBL-25)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+    <div class="card">
+      <h3>Steam 20 USD</h3>
+      <p>SKU: PG-STM-20</p>
+      <p>Entrega inmediata - Región: Global</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero Steam 20 USD (SKU PG-STM-20)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="videojuegos" class="container">
+  <h2>Videojuegos</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Juego PS5</h3>
+      <p>SKU: PG-PS5-RND</p>
+      <p>Entrega digital inmediata</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero Juego PS5 (SKU PG-PS5-RND)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+    <div class="card">
+      <h3>Juego PC</h3>
+      <p>SKU: PG-PC-RND</p>
+      <p>Entrega digital inmediata</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero Juego PC (SKU PG-PC-RND)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="suscripciones" class="container">
+  <h2>Suscripciones</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>PS Plus 1 mes</h3>
+      <p>SKU: PG-PSP-1M</p>
+      <p>Precio: 9.99 USD</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero PS Plus 1 mes (SKU PG-PSP-1M)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+    <div class="card">
+      <h3>Game Pass 1 mes</h3>
+      <p>SKU: PG-GPU-1M</p>
+      <p>Precio: 16.99 USD</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola PixelGift, quiero Game Pass 1 mes (SKU PG-GPU-1M)" target="_blank">Comprar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="container">
+  <h2>Nosotros</h2>
+  <p>Somos gamers, como vos. Traemos gift cards, suscripciones y juegos digitales de forma rápida y segura.</p>
+  <p>Garantía: códigos 100% originales y verificados.</p>
+  <p>Horario: Lunes a Domingo, 10–22 hs (ARG)</p>
+</section>
+
+<section id="faq" class="container">
+  <h2>FAQ</h2>
+  <p><strong>¿Cómo recibo mi compra?</strong> Código por Email/WhatsApp inmediatamente.</p>
+  <p><strong>¿Qué pasa si el código no funciona?</strong> Revisá región y contactanos para reemplazo.</p>
+  <p><strong>¿Región?</strong> Indicada en cada producto.</p>
+  <p><strong>¿Factura?</strong> Sí, emitimos comprobante.</p>
+</section>
+
+<section id="contacto" class="container">
+  <h2>Contacto</h2>
+  <p>¿Dudas? Escribinos por WhatsApp o completá el formulario.</p>
+  <a href="https://wa.me/549XXXXXXXXXX" class="btn-sub" target="_blank">Comprar por WhatsApp</a>
+  <p>Email: soporte@pixelgift.example</p>
+</section>
+
+<footer>
+  © 2025 PixelGift — Hecho para gamers. <a href="#terms">Términos</a> • <a href="#privacy">Privacidad</a> • Soporte
+</footer>
+
+</body>
+</html>
